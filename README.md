@@ -81,9 +81,10 @@
 
 - [AI 个人站](https://jiangbin-ai.pages.dev)
 - [公开项目案例](https://jiangbin-ai.pages.dev/projects)
+- [Substack（Newsletter）](https://jiangbingo.substack.com)
 - [LinkedIn](https://www.linkedin.com/in/jiangbingo/)
 - [Email](mailto:jiangbingo@hotmail.com)
 
 ---
 
-_Updated: September 2026_
+_Updated: October 2026_
