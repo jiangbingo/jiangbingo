@@ -83,13 +83,13 @@ harness 级递归自改进（RSI）的机制级复现与对照实验——「机
 
 | 项目 | 说明 |
 | --- | --- |
-| [Reno Design Tool](https://github.com/jiangbingo/reno-design-tool) | 单文件 2D/3D 户型装修设计台（Canvas 施工图 + three.js 漫游），Playwright 交互验收；复刻 31 万浏览 AI 工具创意，可在线试玩 |
+| [Reno Design Tool](https://github.com/jiangbingo/reno-design-tool) | 零构建 2D/3D 户型装修设计台（Canvas 施工图 + three.js 漫游），Playwright 交互验收；复刻 31 万浏览 AI 工具创意，可在线试玩 |
 | [Games](https://github.com/jiangbingo/games) | 儿童逻辑游戏中心：26 个游戏 + 3D 迷宫世界（PWA） |
 | [AI Learning Hub](https://github.com/jiangbingo/ai-learning-hub) | AI 编程与智能体工程学习地图、方法与资源整理 |
-| [Mission Control](https://github.com/jiangbingo/mission-control) | 任务调度与可视化控制台探索 |
 | [RepoCleaner](https://github.com/jiangbingo/repoCleaner) | AI 辅助的仓库清理工具 |
 | [YoudaoNote → Obsidian](https://github.com/jiangbingo/youdaonote-to-obsidian) | 笔记迁移工具 |
-| [Bingo InvestTrack](https://github.com/jiangbingo/bingoInvestTrack) | 数据追踪仪表盘的开源实践 |
+
+更多公开产出——Hugging Face 数据集、Agent Skill、工程博文与 AI 影像作品——见 [jiangbin-ai.pages.dev](https://jiangbin-ai.pages.dev) 首页「精选产出」。
 
 ## 联系方式
 
